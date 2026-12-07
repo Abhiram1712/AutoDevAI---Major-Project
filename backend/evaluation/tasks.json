@@ -1,0 +1,8 @@
+[
+  {"id":"health-auth","area":"platform","acceptance":"health endpoint responds and protected routes reject missing credentials"},
+  {"id":"repository-search","area":"repository","acceptance":"owned repository search returns bounded text matches"},
+  {"id":"approval-safety","area":"workflow","acceptance":"unapproved, stale, and rejected changes cannot be applied"},
+  {"id":"durable-resume","area":"workflow","acceptance":"workflow checkpoints survive process restart"},
+  {"id":"socket-ownership","area":"security","acceptance":"users cannot join another user's thread"},
+  {"id":"git-visibility","area":"git","acceptance":"git status and branch metadata are ownership protected"}
+]

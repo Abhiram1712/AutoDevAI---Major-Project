@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Generated data & cloned repositories
+chroma_data/
+repositories/
+backend/storage/
+
+# Build & logs
+frontend/dist/
+*.log
+npm-debug.log*
+
+# Generated documentation binaries
+Documentation/*.docx
+Documentation/*.pdf
